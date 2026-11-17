@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ハルバディー | プロフィール</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 55%, #0f3460 100%);
+    color: #f0f0f5;
+    min-height: 100vh;
+    padding: 40px 20px 60px;
+  }
+  .container { max-width: 680px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 36px; }
+  .avatar {
+    width: 110px; height: 110px; border-radius: 50%;
+    background: linear-gradient(135deg, #e94560, #533483);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 52px; margin: 0 auto 18px;
+    box-shadow: 0 8px 30px rgba(233, 69, 96, 0.35);
+  }
+  h1 { font-size: 34px; letter-spacing: 0.06em; margin-bottom: 8px; }
+  .tagline { color: #b8c0d8; font-size: 16px; line-height: 1.7; }
+  .card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    padding: 22px 24px;
+    margin-bottom: 18px;
+    backdrop-filter: blur(6px);
+  }
+  .card h2 { font-size: 18px; margin-bottom: 12px; color: #ffd166; }
+  .card p, .card li { color: #dde3f0; line-height: 1.8; font-size: 15px; }
+  .card ul { list-style: none; }
+  .card li::before { content: "▸ "; color: #e94560; }
+  .goal {
+    text-align: center;
+    background: linear-gradient(135deg, rgba(233,69,96,0.25), rgba(83,52,131,0.25));
+    border: 1px solid rgba(233, 69, 96, 0.45);
+  }
+  .goal .big { font-size: 22px; font-weight: bold; color: #fff; }
+  footer { text-align: center; margin-top: 34px; color: #8d97b5; font-size: 13px; }
+  footer a { color: #ffd166; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">🎬</div>
+      <h1>ハルバディー</h1>
+      <p class="tagline">YouTubeで自由にバラエティ動画を投稿しています。<br>歴史と野球とゲームが好きです。</p>
+    </header>
+
+    <section class="card">
+      <h2>📺 YouTube</h2>
+      <p>チャンネル名「ハルバディー」で、ジャンルにとらわれない自由な動画を投稿中。面白いと思ったことをそのまま動画にしています。</p>
+    </section>
+
+    <section class="card">
+      <h2>好きなもの</h2>
+      <ul>
+        <li>歴史（日本史・世界史どちらも。推しはナポレオン）</li>
+        <li>野球</li>
+        <li>eFootball</li>
+        <li>マクドナルド</li>
+      </ul>
+    </section>
+
+    <section class="card goal">
+      <h2>🎯 今の目標</h2>
+      <p class="big">YouTubeで収益化して、まず1万円稼ぐ</p>
+      <p>応援してもらえると嬉しいです。</p>
+    </section>
+
+    <footer>
+      <p><a href="https://github.com/superharumasakin-a11y">GitHub: superharumasakin-a11y</a></p>
+      <p>© 2026 ハルバディー</p>
+    </footer>
+  </div>
+</body>
+</html>
